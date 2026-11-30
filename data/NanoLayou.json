@@ -1,0 +1,25 @@
+{
+    "id": 151,
+    "name": "Nano Layou",
+    "image1": "MediumDemon.png",
+    "image2": "MediumDemonText.png",
+    "author": "Cheez11111",
+    "creators": ["Cheez11111"],
+    "verifier": "Cheez11111",
+    "clickMethod": "Click On Steps",
+    "verification": "https://www.youtube.com/watch?v=njOpbJ7Pn3k",
+    "percentToQualify": 50,
+    "enjoyment": "10/10",
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 151,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+
+        }
+    ]
+}
