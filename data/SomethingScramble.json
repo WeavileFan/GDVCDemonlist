@@ -1,0 +1,25 @@
+{
+    "id": 153,
+    "name": "Something Scramble",
+    "image1": "HardDemon.png",
+    "image2": "HardDemonText.png",
+    "author": "Cheez11111",
+    "creators": ["Cheez11111"],
+    "verifier": "Cheez11111",
+    "clickMethod": "Click On Steps",
+    "verification": "https://www.youtube.com/watch?v=R4m64WDBJfw",
+    "percentToQualify": 50,
+    "enjoyment": "10/10",
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 153,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+
+        }
+    ]
+}
