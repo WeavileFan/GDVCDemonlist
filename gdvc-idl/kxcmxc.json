@@ -1,0 +1,27 @@
+{
+    "id": 111,
+    "name": "kxcmxc [Cleared] [Top 1] [Tentative]",
+    "author": "Phobixl",
+    "creators": ["Phobixl"],
+    "verifier": "100% by Phobixl",
+    "clickMethod": "-",
+    "verification": "https://youtu.be/s16_LIf7BhU?si=pjg9lWVhNNKTmSMn",
+    "percentToQualify": 101,
+    "enjoyment": "8/10",
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 111,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+            "user": "Phobixl",
+            "link": "https://www.youtube.com/watch?v=tLZ3FA59sz4&pp=0gcJCSsMAYcqIYzv",
+            "percent": 100,
+            "hz": 240,
+            "clickMethod": "CBF"
+        }
+    ]
+}
