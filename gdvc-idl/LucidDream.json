@@ -17,13 +17,11 @@
     ],
     "records": [
         {
-          {
-              "user": "nMelon",
-              "link": "https://www.youtube.com/watch?v=VUNX1iVZXjM",
-              "percent": 100,
-              "hz": 60,
-              "clickMethod": "COS"
-          },
+            "user": "nMelon",
+            "link": "https://www.youtube.com/watch?v=VUNX1iVZXjM",
+            "percent": 100,
+            "hz": 60,
+            "clickMethod": "COS"
         }
     ]
 }
