@@ -1,0 +1,29 @@
+{
+    "id": 101,
+    "name": "LUCID DREAM [Cleared] [Former Top 1]",
+    "author": "nMelon",
+    "creators": ["nMelon"],
+    "verifier": "100% by nMelon",
+    "clickMethod": "-",
+    "verification": "https://www.youtube.com/watch?v=VUNX1iVZXjM",
+    "percentToQualify": 101,
+    "enjoyment": "-",
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 101,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+          {
+              "user": "nMelon",
+              "link": "https://www.youtube.com/watch?v=VUNX1iVZXjM",
+              "percent": 100,
+              "hz": 60,
+              "clickMethod": "COS"
+          },
+        }
+    ]
+}
