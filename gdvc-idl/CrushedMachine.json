@@ -1,0 +1,27 @@
+{
+    "id": 107,
+    "name": "Crushed Machine [Cleared] [Former Top 1]",
+    "author": "SirAlekReal",
+    "creators": ["SirAlekReal"],
+    "verifier": "100% by SirAlekReal",
+    "clickMethod": "-",
+    "verification": "https://www.youtube.com/watch?v=rpERfoVs2Kk",
+    "percentToQualify": 101,
+    "enjoyment": "3/10",
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 107,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+            "user": "SirAlekReal",
+            "link": "https://www.youtube.com/watch?v=rpERfoVs2Kk",
+            "percent": 100,
+            "hz": 240,
+            "clickMethod": "CBF"
+        }
+    ]
+}
