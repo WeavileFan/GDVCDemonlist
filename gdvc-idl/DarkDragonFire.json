@@ -1,0 +1,27 @@
+{
+    "id": 105,
+    "name": "Dark Dragon Fire [Cleared] [Former Top 1]",
+    "author": "Strdeh",
+    "creators": ["Strdeh"],
+    "verifier": "100% by Strdeh",
+    "clickMethod": "-",
+    "verification": "https://www.youtube.com/watch?v=itkZfBeTP1I",
+    "percentToQualify": 101,
+    "enjoyment": "4/10",
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 105,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+            "user": "Strdeh",
+            "link": "https://www.youtube.com/watch?v=6LD9C1D01pA",
+            "percent": 100,
+            "hz": 240,
+            "clickMethod": "CBF"
+        }
+    ]
+}
