@@ -178,7 +178,7 @@ export default {
                         4. Must be physically possible in the current version of Geometry Dash
                     </p>
                     <p>
-                        5. Must be unverified
+                        5. Must be unverified or a former/current top 1
                     </p>
                     <p>
                         6. Cannot contain secret ways
