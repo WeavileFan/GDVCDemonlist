@@ -19,7 +19,11 @@
     ],
     "records": [
         {
-
+            "user": "Strdeh",
+            "link": "https://www.youtube.com/watch?v=YADW4Q7WecI",
+            "percent": 100,
+            "hz": 60,
+            "clickMethod": "CBF"
         }
     ]
 }
