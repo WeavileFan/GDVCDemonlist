@@ -64,6 +64,13 @@
             "percent": 100,
             "hz": 300,
             "clickMethod": "CBF"
+        },
+        {
+            "user": "bxinthabrakk",
+            "link": "https://www.youtube.com/watch?v=-o1BrRLewZE",
+            "percent": 100,
+            "hz": 240,
+            "clickMethod": "CBF"
         }
     ]
 }
