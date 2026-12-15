@@ -186,8 +186,9 @@ export default {
                     <p>
                         7. Should not require TPS bypass to be possible; should be possible on 240 FPS or CBF
                     </p>
-                    <br />
-                    <p>A level will only be removed from the list once it has been both verified and rated</p>
+                    <p>
+                        8. Cannot be longer than 90 minutes
+                    </p>
                 </div>
             </div>
         </main>
