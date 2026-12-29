@@ -3,11 +3,9 @@
     "name": "Uprise [Tentative]",
     "author": "DewDemonReuploads",
     "creators": ["RiotsRebornGMD"],
-    "verifier": "-",
-    "clickMethod": "-",
+    "verifier": "0%",
     "verification": "https://youtu.be/Z44FMZUQeJE?si=BGEODoS1LePkvXBY",
     "percentToQualify": 0,
-    "enjoyment": "-",
     "password": "Copyable",
     "popupIDs": [
         {
@@ -18,5 +16,6 @@
     "records": [
         {
         }
-    ]
+    ],
+    "tags": ["Hack-verified level", "Memory", "Move trigger abuse"]
 }
