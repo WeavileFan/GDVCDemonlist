@@ -1,6 +1,6 @@
 {
     "id": 107,
-    "name": "Crushed Machine [Cleared] [Former Top 1]",
+    "name": "Crushed Machine",
     "author": "SirAlekReal",
     "creators": ["SirAlekReal"],
     "verifier": "100% by SirAlekReal",
@@ -23,5 +23,6 @@
             "hz": 240,
             "clickMethod": "CBF"
         }
-    ]
+    ],
+    tags: ["Former Top 1", "Cleared", "Wave timings", "2.2"]
 }
