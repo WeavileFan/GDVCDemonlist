@@ -23,5 +23,5 @@
             "clickMethod": "CBF"
         }
     ],
-    tags: ["Cleared", "Tentative placement", "Current top 1", "Cube timings", "Ship control"]
+    "tags": ["Cleared", "Tentative placement", "Current top 1", "Cube timings", "Ship control"]
 }
