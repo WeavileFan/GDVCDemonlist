@@ -30,5 +30,6 @@
             "hz": 300,
             "clickMethod": "COS"
         }
-    ]
+    ],
+    "tags": ["Joke level", "Ship control", "Stright fly"]
 }
