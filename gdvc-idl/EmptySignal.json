@@ -1,6 +1,6 @@
 {
     "id": 123,
-    "name": "Empty Signal [Tentative]",
+    "name": "Empty Signal",
     "author": "jaydangmd",
     "creators": ["jaydangmd"],
     "verifier": "-",
@@ -18,5 +18,6 @@
     "records": [
         {
         }
-    ]
+    ],
+    "tags": ["Tentative placement", "Memory", "Upcoming Top 1", "Former IDL Top 1"]
 }
