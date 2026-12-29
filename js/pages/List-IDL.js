@@ -37,6 +37,9 @@ export default {
                         :verifier="level.verifier"
                         :click-method="level.clickMethod"
                     ></LevelAuthors>
+                    <div style="display:flex">
+                        <div v-for="tag in level.tags" class="tag">{{tag}}</div>
+                    </div>
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
                     <ul class="stats">
     <li>
