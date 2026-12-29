@@ -72,5 +72,6 @@
             "hz": 300,
             "clickMethod": "CBF"
         }
-    ]
+    ],
+    "tags": ["Straight fly", "Memory", "Blind transtions", "Low-CPS Spam", "2.0"]
 }
