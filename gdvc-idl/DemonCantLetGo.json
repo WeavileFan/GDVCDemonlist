@@ -3,11 +3,9 @@
     "name": "Demon Can't Let Go [Unnerfed]",
     "author": "strdeh",
     "creators": ["strdeh"],
-    "verifier": "-",
-    "clickMethod": "-",
+    "verifier": "0%",
     "verification": "https://youtu.be/-Tz6ICatIEo",
     "percentToQualify": 0,
-    "enjoyment": "-",
     "password": "Copyable",
     "popupIDs": [
         {
@@ -18,5 +16,6 @@
     "records": [
         {
         }
-    ]
+    ],
+    "tags": ["Unbalanced", "Cube timings"]
 }
