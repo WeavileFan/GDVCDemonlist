@@ -37,5 +37,6 @@
             "hz": 240,
             "clickMethod": "CBF"
         }
-    ]
+    ],
+    tags: ["Hack-verified level"]
 }
