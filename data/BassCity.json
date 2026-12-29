@@ -37,5 +37,6 @@
             "hz": 240,
             "clickMethod": "CBF"
         }
-    ]
+    ],
+    tags: ["Nine Circles level", "Wave timings", "Dual", "2.2"]
 }
