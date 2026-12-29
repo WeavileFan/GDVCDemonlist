@@ -1,10 +1,9 @@
 {
     "id": 111,
-    "name": "kxcmxc [Cleared] [Top 1] [Tentative]",
+    "name": "kxcmxc",
     "author": "Phobixl",
     "creators": ["Phobixl"],
     "verifier": "100% by Phobixl",
-    "clickMethod": "-",
     "verification": "https://youtu.be/s16_LIf7BhU?si=pjg9lWVhNNKTmSMn",
     "percentToQualify": 101,
     "enjoyment": "8/10",
@@ -23,5 +22,6 @@
             "hz": 240,
             "clickMethod": "CBF"
         }
-    ]
+    ],
+    tags: ["Cleared", "Tentative placement", "Current top 1", "Cube timings", "Ship control"]
 }
