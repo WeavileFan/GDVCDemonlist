@@ -40,6 +40,7 @@ export default {
                     <div style="display:flex">
                         <div v-for="tag in level.tags" class="tag">{{tag}}</div>
                     </div>
+                    <p><i>{{level.desc || "No description is available for this level."}}</i></p>
                     <iframe class="video" id="videoframe" :src="video" frameborder="0"></iframe>
                     <ul class="stats">
     <li>
