@@ -1,0 +1,21 @@
+{
+    "id": 170,
+    "name": "Shooting Star",
+    "author": "nMelon",
+    "creators": ["nMelon"],
+    "verifier": "0%",
+    "verification": "https://youtu.be/E6jfnys_nMk",
+    "percentToQualify": 0,
+    "password": "Copyable",
+    "popupIDs": [
+        {
+            "id": 170,
+            "text": "Allowed (Default)"
+        }
+    ],
+    "records": [
+        {
+        }
+    ],
+    "tags": ["IDL Top 1", "Timings", "Spam", "Memory"]
+}
